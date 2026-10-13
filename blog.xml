@@ -9,7 +9,7 @@
 <link>https://sinabr.github.io/blog.html</link>
 <atom:link href="https://sinabr.github.io/blog.xml" rel="self" type="application/rss+xml"/>
 <description>CMU SCS PhD student building AI agents and machine-learning systems for autonomous laboratories and scientific discovery.</description>
-<generator>quarto-1.10.18</generator>
+<generator>quarto-1.10.19</generator>
 <lastBuildDate>Thu, 27 Aug 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Safe closed-loop agentic dose-response experiments using the Model Hardware Standard</title>
@@ -196,7 +196,7 @@ The lab run above is from our work with MHS at CMU during the research preview. 
 
 
 
-<p>I am looking for Summer 2027 research and applied-science internships on teams building ML systems. I am particularly interested in:</p>
+<p>I am looking for Summer 2027 research and applied-science internships in ML systems, reinforcement learning, simulation, generative AI, and AI agents. I am particularly interested in:</p>
 <ul>
 <li>Agentic scientific discovery and closed-loop experimental systems</li>
 <li>Autonomous laboratories and laboratory automation</li>

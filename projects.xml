@@ -9,7 +9,7 @@
 <link>https://sinabr.github.io/projects.html</link>
 <atom:link href="https://sinabr.github.io/projects.xml" rel="self" type="application/rss+xml"/>
 <description>CMU SCS PhD student building AI agents and machine-learning systems for autonomous laboratories and scientific discovery.</description>
-<generator>quarto-1.10.18</generator>
+<generator>quarto-1.10.19</generator>
 <lastBuildDate>Thu, 27 Aug 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Safe closed-loop agentic dose-response experiments using MHS</title>
@@ -104,7 +104,7 @@
   <pubDate>Thu, 15 Jan 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Agentic Orchestration and Fault Recovery</title>
+  <title>Agentic Fault Recovery for Orchestration of Programmable Cloud Laboratories</title>
   <link>https://sinabr.github.io/projects/agentic_lab_automation.html</link>
   <description><![CDATA[ 
 
