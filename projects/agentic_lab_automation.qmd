@@ -1,5 +1,5 @@
 ---
-title: "Agentic Orchestration and Fault Recovery"
+title: "Agentic Fault Recovery for Orchestration of Programmable Cloud Laboratories"
 date: 2025-03-01
 categories: [agents, rl-llm, decision-making]
 ---

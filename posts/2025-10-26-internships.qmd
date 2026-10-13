@@ -1,11 +1,11 @@
 ---
 title: "Now seeking Summer 2027 internships"
 date: 2025-10-26
-date-modified: 2026-08-28
+date-modified: 2026-10-13
 categories: [career]
 ---
 
-I am looking for Summer 2027 research and applied-science internships on teams building ML systems. I am particularly interested in:
+I am looking for Summer 2027 research and applied-science internships in ML systems, reinforcement learning, simulation, generative AI, and AI agents. I am particularly interested in:
 
 - Agentic scientific discovery and closed-loop experimental systems
 - Autonomous laboratories and laboratory automation

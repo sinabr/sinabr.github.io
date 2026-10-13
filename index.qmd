@@ -14,7 +14,7 @@ I am a PhD student in the **School of Computer Science** at **Carnegie Mellon Un
 
 Most recently, I led CMU's work using the [Model Hardware Standard (MHS)](posts/2026-08-27-mhs-preview.qmd) in the limited research preview: I built instrument drivers and orchestration so an AI agent could coordinate a liquid handler, plate reader, robotic arm, and cameras for closed-loop dose-response experiments. [*Nature* covered the work](https://www.nature.com/articles/d41586-026-02990-8) on 24 September 2026.
 
-I am seeking **Summer 2027** research and applied-science internships in agentic scientific discovery, autonomous laboratories, generative AI, reinforcement learning, and ML systems.
+I am seeking **Summer 2027** research and applied-science internships in ML systems, reinforcement learning, simulation, generative AI, and AI agents.
 
 [[Resume (PDF)]](files/Sina_Barazandeh_Resume.pdf) · [[Academic CV (PDF)]](files/Sina_Barazandeh_CV.pdf)
 

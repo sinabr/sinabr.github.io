@@ -10,11 +10,12 @@ School of Computer Science, Computational Biology Department
 Advisor: Dr. Jose Lugo-Martinez
 
 ## Research Focus
-Agentic scientific discovery, autonomous laboratories, and laboratory automation.
+Machine-learning systems, reinforcement learning, generative and foundation models, and AI agents, with applications in scientific discovery, simulation, and autonomous laboratories.
 
 ## Selected Research Experience
 - **Model Hardware Standard research preview (2026):** Led CMU's work using MHS; built drivers and orchestration for an AI agent to coordinate a liquid handler, plate reader, robotic arm, and cameras in closed-loop dose-response experiments. [Case study](posts/2026-08-27-mhs-preview.qmd). Covered in [*Nature* News](https://www.nature.com/articles/d41586-026-02990-8) (24 September 2026).
 - **simPCL:** Developing a simulator and benchmark generator for planning and fault recovery in programmable cloud laboratories.
+- **Agentic Fault Recovery for Orchestration of Programmable Cloud Laboratories:** Work in progress. [Project](projects/agentic_lab_automation.qmd)
 - **AI Scientist Summer Workshop (2026):** Contributed talk on agentic fault recovery for autonomous orchestration of programmable cloud laboratories.
 - **Predictive Phenomics (2026):** Poster, *Agentic Recovery for Orchestration of Programmable Cloud Laboratories*, Washington, DC. [Agenda](https://pnnl.cventevents.com/event/b1510a8f-c5a0-4ae7-bd74-23a2cc86873a/agenda).
 
@@ -33,7 +34,7 @@ Glickman, K. (24 September 2026). [AI system helps lab devices 'talk' with each 
 - Tabrizi, S.S., **Barazandeh, S.**, et al. (2025). RNAtranslator: Modeling protein-conditional RNA design as sequence-to-sequence natural language translation. *PLOS Computational Biology*, 21(10): e1013541.
 
 ## Seeking
-Summer 2027 research and applied-science internships in agentic scientific discovery, autonomous laboratories, generative AI, reinforcement learning, and ML systems.
+Summer 2027 research and applied-science internships in ML systems, reinforcement learning, simulation, generative AI, and AI agents.
 
 [Download full CV (PDF)](files/Sina_Barazandeh_CV.pdf)
 
