@@ -12,6 +12,16 @@ Below are selected publications. See my [Google Scholar](https://scholar.google.
 
 [[Project]](projects/pcl_simulation.qmd)
 
+## Preprints
+
+**2026**
+
+**Barazandeh, S.**, Banka, A., Lugo-Martinez, J. (2026). ShiftCache: Fast and Exact Indel Effect Prediction by Reusing Shifted Reference Encodings. *arXiv preprint* arXiv:2611.11976.
+[[arXiv]](https://arxiv.org/abs/2611.11976)
+
+**Barazandeh, S.**, Lundell, B.E., Lugo-Martinez, J. (2026). Late but Valuable: Why Deadlines Change the Measured Value of LLM Reasoning. *arXiv preprint* arXiv:2611.11910.
+[[arXiv]](https://arxiv.org/abs/2611.11910)
+
 ## Peer-Reviewed Publications
 
 **2026**

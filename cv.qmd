@@ -33,6 +33,10 @@ Glickman, K. (24 September 2026). [AI system helps lab devices 'talk' with each 
 - **Barazandeh, S.**, et al. (2025). UTRGAN: Learning to generate 5' UTR sequences for optimized translation efficiency and gene expression. *Bioinformatics Advances*, 5(1): vbaf134.
 - Tabrizi, S.S., **Barazandeh, S.**, et al. (2025). RNAtranslator: Modeling protein-conditional RNA design as sequence-to-sequence natural language translation. *PLOS Computational Biology*, 21(10): e1013541.
 
+## Preprints
+- **Barazandeh, S.**, Banka, A., Lugo-Martinez, J. (2026). ShiftCache: Fast and Exact Indel Effect Prediction by Reusing Shifted Reference Encodings. [arXiv:2611.11976](https://arxiv.org/abs/2611.11976).
+- **Barazandeh, S.**, Lundell, B.E., Lugo-Martinez, J. (2026). Late but Valuable: Why Deadlines Change the Measured Value of LLM Reasoning. [arXiv:2611.11910](https://arxiv.org/abs/2611.11910).
+
 ## Seeking
 Summer 2027 research and applied-science internships in ML systems, reinforcement learning, simulation, generative AI, and AI agents.
 
