@@ -9,7 +9,7 @@
 <link>https://sinabr.github.io/blog.html</link>
 <atom:link href="https://sinabr.github.io/blog.xml" rel="self" type="application/rss+xml"/>
 <description>CMU SCS PhD student building AI agents and machine-learning systems for autonomous laboratories and scientific discovery.</description>
-<generator>quarto-1.10.19</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Thu, 27 Aug 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Safe closed-loop agentic dose-response experiments using the Model Hardware Standard</title>
